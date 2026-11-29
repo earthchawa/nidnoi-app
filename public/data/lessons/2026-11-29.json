@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-29",
+  "theme": "Food Delivery Instructions",
+  "context": "Messaging a delivery rider",
+  "words": [
+    {
+      "id": "20261129-1",
+      "thai": "ปักหมุด",
+      "phonetic": "bpàk-mùt",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "english": "to drop a pin / set a GPS pin",
+      "category": "verb",
+      "example": {
+        "thai": "ช่วยส่งตามที่ปักหมุดไว้ได้เลยครับ",
+        "phonetic": "chûay sòng dtaam têe bpàk-mùt wái dâai loie kráp",
+        "english": "Please deliver to the pinned location."
+      },
+      "note": "Riders frequently call asking for directions; telling them to follow where you 'bpàk-mùt' saves lengthy phone conversations."
+    },
+    {
+      "id": "20261129-2",
+      "thai": "หน้าตึก",
+      "phonetic": "nâa-dtùek",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "english": "in front of the building",
+      "category": "noun",
+      "example": {
+        "thai": "ผมกำลังลงไปรอที่หน้าตึกครับ",
+        "phonetic": "pŏm gam-lang long bpai ror têe nâa-dtùek kráp",
+        "english": "I am heading down to wait in front of the building."
+      },
+      "note": "Most condo complexes do not allow riders into residential elevators, so this is the default meeting spot."
+    },
+    {
+      "id": "20261129-3",
+      "thai": "วางไว้",
+      "phonetic": "waang-wái",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "english": "to leave / set down (something)",
+      "category": "verb",
+      "example": {
+        "thai": "วางไว้บนโต๊ะหน้าล็อบบี้ได้เลยครับ",
+        "phonetic": "waang wái bon dtó nâa lóp-bêe dâai loie kráp",
+        "english": "You can leave it on the table in front of the lobby."
+      },
+      "note": "Adding 'dâai loie' (can do so right away) after this makes it a polite, natural instruction for contactless delivery."
+    },
+    {
+      "id": "20261129-4",
+      "thai": "แขวน",
+      "phonetic": "kwăen",
+      "tones": [
+        "rising"
+      ],
+      "english": "to hang",
+      "category": "verb",
+      "example": {
+        "thai": "รบกวนแขวนไว้ที่รั้วบ้านได้เลยครับ",
+        "phonetic": "róp-guan kwăen wái têe rúaa bâan dâai loie kráp",
+        "english": "Please hang it on the front gate."
+      },
+      "note": "If you live in a townhouse or detached home, delivery drivers typically hook food bags onto your gate."
+    },
+    {
+      "id": "20261129-5",
+      "thai": "รั้ว",
+      "phonetic": "rúaa",
+      "tones": [
+        "high"
+      ],
+      "english": "fence / gate",
+      "category": "noun",
+      "example": {
+        "thai": "บ้านผมอยู่หลังรั้วสีขาวครับ",
+        "phonetic": "bâan pŏm yòo lăng rúaa sĕe-kăao kráp",
+        "english": "My house is behind the white gate."
+      },
+      "note": "Describing the color of your 'rúaa' is the fastest visual landmark for drivers navigating residential alleys (sois)."
+    }
+  ]
+}
