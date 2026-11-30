@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-30",
+  "theme": "At a DIY & Hardware Store",
+  "context": "At a DIY store",
+  "words": [
+    {
+      "id": "20261130-1",
+      "thai": "กาว",
+      "phonetic": "kaaw",
+      "tones": [
+        "mid"
+      ],
+      "english": "glue / adhesive",
+      "category": "Noun",
+      "example": {
+        "thai": "มีกาวตราช้างไหมครับ",
+        "phonetic": "mee kaaw traa-cháang mǎi khráp",
+        "english": "Do you have super glue?"
+      },
+      "note": "'กาวตราช้าง' (Elephant Brand Glue) is the universal Thai term for super glue."
+    },
+    {
+      "id": "20261130-2",
+      "thai": "ถ่าน",
+      "phonetic": "thàan",
+      "tones": [
+        "low"
+      ],
+      "english": "battery",
+      "category": "Noun",
+      "example": {
+        "thai": "ขอซื้อถ่านสองเอสี่ก้อนครับ",
+        "phonetic": "khɔ̌ɔ sʉ́ʉ thàan sɔ̌ɔng-ee sìi kɔ̂n khráp",
+        "english": "I would like four AA batteries, please."
+      },
+      "note": "Standard AA or AAA disposable batteries are called 'ถ่าน' in everyday speech, while phone or car batteries are called 'แบตเตอรี่'."
+    },
+    {
+      "id": "20261130-3",
+      "thai": "สายไฟ",
+      "phonetic": "sǎai-fai",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "english": "extension cord / power wire",
+      "category": "Noun",
+      "example": {
+        "thai": "อยากได้สายไฟยาวสามเมตรครับ",
+        "phonetic": "yàak dâi sǎai-fai yaaw sǎam meet khráp",
+        "english": "I would like a 3-meter extension cord."
+      },
+      "note": "'สายไฟ' refers to electrical wire or extension leads in household context."
+    },
+    {
+      "id": "20261130-4",
+      "thai": "ไขควง",
+      "phonetic": "khǎi-khuaang",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "english": "screwdriver",
+      "category": "Noun",
+      "example": {
+        "thai": "มีไขควงปากแฉกไหมครับ",
+        "phonetic": "mee khǎi-khuaang pàak-chɛ̀ɛk mǎi khráp",
+        "english": "Do you have a Phillips screwdriver?"
+      },
+      "note": "Specify 'ปากแฉก' for a Phillips (cross-head) screwdriver, or 'ปากแบน' for a flathead screwdriver."
+    },
+    {
+      "id": "20261130-5",
+      "thai": "บันได",
+      "phonetic": "ban-dai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "ladder / step stool",
+      "category": "Noun",
+      "example": {
+        "thai": "บันไดนี้พับได้ไหมครับ",
+        "phonetic": "ban-dai níi pháp dâi mǎi khráp",
+        "english": "Is this ladder foldable?"
+      },
+      "note": "'บันได' covers both staircase stairs and portable ladders. Add 'พับ' (fold) to specify a folding ladder."
+    }
+  ]
+}
