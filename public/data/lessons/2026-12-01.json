@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "theme": "At a Co-Working Space",
+  "context": "At a co-working space",
+  "words": [
+    {
+      "id": "20261201-1",
+      "thai": "ปลั๊กไฟ",
+      "phonetic": "plak fai",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "english": "power outlet / plug socket",
+      "category": "Amenities",
+      "example": {
+        "thai": "มีปลั๊กไฟให้ใช้ไหมครับ",
+        "phonetic": "mii plak fai hai chai mai khrap",
+        "english": "Is there a power outlet available to use?"
+      },
+      "note": "Most cafes in Thailand offer power outlets, but dedicated co-working spaces guarantee plug access at almost every desk."
+    },
+    {
+      "id": "20261201-2",
+      "thai": "รหัส",
+      "phonetic": "ra hat",
+      "tones": [
+        "high",
+        "low"
+      ],
+      "english": "password / code",
+      "category": "Technology",
+      "example": {
+        "thai": "ขอรหัสไวไฟหน่อยครับ",
+        "phonetic": "khɔɔ ra hat wai fai nɔɔi khrap",
+        "english": "May I have the Wi-Fi password, please?"
+      },
+      "note": "Often printed on your receipt or written on a sign near the main counter."
+    },
+    {
+      "id": "20261201-3",
+      "thai": "เชื่อมต่อ",
+      "phonetic": "chueam tɔɔ",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "english": "to connect (network or device)",
+      "category": "Technology",
+      "example": {
+        "thai": "เชื่อมต่อไวไฟไม่ได้ครับ",
+        "phonetic": "chueam tɔɔ wai fai mai dai khrap",
+        "english": "I cannot connect to the Wi-Fi."
+      },
+      "note": "Use this phrase when seeking assistance from staff if network authentication fails."
+    },
+    {
+      "id": "20261201-4",
+      "thai": "ที่นั่ง",
+      "phonetic": "thii nang",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "english": "seat / seating area",
+      "category": "Facility",
+      "example": {
+        "thai": "ที่นั่งตรงนั้นว่างไหมครับ",
+        "phonetic": "thii nang trong nan waang mai khrap",
+        "english": "Is that seat over there available?"
+      },
+      "note": "It is polite to ask before pulling up a chair from an adjacent desk."
+    },
+    {
+      "id": "20261201-5",
+      "thai": "เงียบ",
+      "phonetic": "ngiap",
+      "tones": [
+        "falling"
+      ],
+      "english": "quiet / silent",
+      "category": "Environment",
+      "example": {
+        "thai": "โซนนี้เงียบมากครับ",
+        "phonetic": "sohn nii ngiap maak khrap",
+        "english": "This zone is very quiet."
+      },
+      "note": "Co-working spaces in Thailand usually separate quiet focus zones (โซนเงียบ) from phone call or meeting zones."
+    }
+  ]
+}
