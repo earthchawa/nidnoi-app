@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "theme": "Eating Mookata (Thai BBQ)",
+  "context": "At a Mookata restaurant",
+  "words": [
+    {
+      "id": "20261204-1",
+      "thai": "กระทะ",
+      "phonetic": "krà-thá",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "english": "grill pan / skillet",
+      "category": "noun",
+      "example": {
+        "thai": "กระทะเริ่มไหม้แล้ว ขอเปลี่ยนได้ไหมครับ",
+        "phonetic": "krà-thá rə̂əm mâi lɛ́ɛw, khɔ̌ɔ plìan dâi mǎi khráp",
+        "english": "The grill pan is starting to burn, can we get it changed?"
+      },
+      "note": "At Mookata spots, the domed grill blackens quickly from marinades. Staff will readily replace it with a fresh one when you ask."
+    },
+    {
+      "id": "20261204-2",
+      "thai": "น้ำจิ้ม",
+      "phonetic": "nám-jîm",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "english": "dipping sauce",
+      "category": "noun",
+      "example": {
+        "thai": "ขอน้ำจิ้มเพิ่มอีกถ้วยได้ไหมครับ",
+        "phonetic": "khɔ̌ɔ nám-jîm phôəm ìik thûai dâi mǎi khráp",
+        "english": "Could I have another small bowl of dipping sauce?"
+      },
+      "note": "Thai BBQ lives and dies by its sauce. Most places provide a sweet-spicy chili sauce and a tangy green seafood dip."
+    },
+    {
+      "id": "20261204-3",
+      "thai": "น้ำซุป",
+      "phonetic": "nám-súp",
+      "tones": [
+        "high",
+        "high"
+      ],
+      "english": "soup broth",
+      "category": "noun",
+      "example": {
+        "thai": "ช่วยเติมน้ำซุปให้หน่อยครับ",
+        "phonetic": "chûai toəm nám-súp hâi nɔ̀y khráp",
+        "english": "Please add some more broth for us."
+      },
+      "note": "The narrow trench around the dome holds broth for boiling greens. Because heat evaporates it quickly, broth refills are always free."
+    },
+    {
+      "id": "20261204-4",
+      "thai": "หมูสามชั้น",
+      "phonetic": "mǔu-sǎam-chán",
+      "tones": [
+        "rising",
+        "rising",
+        "high"
+      ],
+      "english": "pork belly",
+      "category": "noun",
+      "example": {
+        "thai": "ขอหมูสามชั้นเพิ่มสองจานครับ",
+        "phonetic": "khɔ̌ɔ mǔu-sǎam-chán phôəm sɔ̌ɔng jaan khráp",
+        "english": "May I have two more plates of pork belly, please?"
+      },
+      "note": "Literally 'three-layer pork'. It is placed right at the top of the grill so its rendered fat greases the dome and flavors the broth."
+    },
+    {
+      "id": "20261204-5",
+      "thai": "ดิบ",
+      "phonetic": "dìp",
+      "tones": [
+        "low"
+      ],
+      "english": "raw / uncooked",
+      "category": "adjective",
+      "example": {
+        "thai": "อย่าเพิ่งคีบนะ หมูยังดิบอยู่เลย",
+        "phonetic": "yàa phôəng khîip ná, mǔu yang dìp yùu loəi",
+        "english": "Don't pick it up yet, the pork is still totally raw!"
+      },
+      "note": "Crucial for food hygiene: always use dedicated utensils to handle raw pork (หมูดิบ) to avoid bacterial contamination."
+    }
+  ]
+}
