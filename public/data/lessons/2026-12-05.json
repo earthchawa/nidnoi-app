@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "theme": "Sending a Parcel at the Post Office",
+  "context": "At the courier shop",
+  "words": [
+    {
+      "id": "20261205-1",
+      "thai": "ส่ง",
+      "phonetic": "sòng",
+      "tones": [
+        "low"
+      ],
+      "english": "to send / to ship",
+      "category": "verb",
+      "example": {
+        "thai": "อยากส่งอันนี้ไปเชียงใหม่ครับ",
+        "phonetic": "yàak sòng an-née bpai chiiang-mài kráp",
+        "english": "I would like to send this to Chiang Mai."
+      },
+      "note": "Thai law requires you to show your original passport or Thai driving license whenever you ship anything domestically or internationally."
+    },
+    {
+      "id": "20261205-2",
+      "thai": "กล่อง",
+      "phonetic": "glɔ̀ɔng",
+      "tones": [
+        "low"
+      ],
+      "english": "cardboard box / parcel box",
+      "category": "noun",
+      "example": {
+        "thai": "มีกล่องไซส์นี้ไหมครับ",
+        "phonetic": "mee glɔ̀ɔng sai née mái kráp",
+        "english": "Do you have a box in this size?"
+      },
+      "note": "Courier shops like Thailand Post, Flash Express, and Kerry sell standardized boxes labeled by letters (e.g., Box 0, A, B, 2B, C)."
+    },
+    {
+      "id": "20261205-3",
+      "thai": "กันกระแทก",
+      "phonetic": "gan-grà-tɛ̂ɛk",
+      "tones": [
+        "mid",
+        "low",
+        "falling"
+      ],
+      "english": "bubble wrap / protective cushioning",
+      "category": "noun",
+      "example": {
+        "thai": "ขอกันกระแทกห่อเพิ่มได้ไหมครับ",
+        "phonetic": "kɔ̌ɔ gan-grà-tɛ̂ɛk hɔ̀ɔ pə̂əm dâai mái kráp",
+        "english": "Can you wrap it with extra bubble wrap?"
+      },
+      "note": "Literally means 'prevent impact'. Most post offices sell rolls by the meter or have packing stations where you can wrap fragile items yourself."
+    },
+    {
+      "id": "20261205-4",
+      "thai": "ชั่ง",
+      "phonetic": "châng",
+      "tones": [
+        "falling"
+      ],
+      "english": "to weigh",
+      "category": "verb",
+      "example": {
+        "thai": "เอาของขึ้นชั่งได้เลยครับ",
+        "phonetic": "ao kɔ̌ɔng kʉ̂n châng dâai looei kráp",
+        "english": "You can put the items on the scale now."
+      },
+      "note": "Shipping fees are primarily determined by weight (ชั่งน้ำหนัก) combined with parcel dimensions (volumetric weight)."
+    },
+    {
+      "id": "20261205-5",
+      "thai": "ด่วน",
+      "phonetic": "dùan",
+      "tones": [
+        "low"
+      ],
+      "english": "express (delivery)",
+      "category": "adjective",
+      "example": {
+        "thai": "ส่งแบบธรรมดาหรือแบบด่วนดีครับ",
+        "phonetic": "sòng bɛ̀ɛp tam-má-daa rʉ̌ʉ bɛ̀ɛp dùan dee kráp",
+        "english": "Would you prefer regular shipping or express shipping?"
+      },
+      "note": "At Thailand Post, asking for 'sòng dùan' typically gets you EMS, which guarantees 1-2 day nationwide delivery with full online tracking."
+    }
+  ]
+}
