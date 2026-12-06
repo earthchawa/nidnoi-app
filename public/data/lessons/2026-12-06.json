@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "theme": "At a Bar / Night Out",
+  "context": "At a bar",
+  "words": [
+    {
+      "id": "20261206-1",
+      "thai": "เบียร์สด",
+      "phonetic": "bia-sòt",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "english": "draft beer",
+      "category": "drink",
+      "example": {
+        "thai": "ที่นี่มีเบียร์สดอะไรบ้างครับ",
+        "phonetic": "thîi-nîi mii bia-sòt à-rai bâang khráp",
+        "english": "What kinds of draft beer do you have here?"
+      },
+      "note": "Most local casual pubs serve bottled lager, so specify 'bia-sòt' if you prefer tap or craft pours."
+    },
+    {
+      "id": "20261206-2",
+      "thai": "น้ำแข็ง",
+      "phonetic": "nám-khɛ̌ng",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "english": "ice",
+      "category": "noun",
+      "example": {
+        "thai": "ขอน้ำแข็งหนึ่งถังครับ",
+        "phonetic": "khɔ̌ɔ nám-khɛ̌ng nʉ̀ng thǎng khráp",
+        "english": "Can I have a bucket of ice, please?"
+      },
+      "note": "Thais routinely drink beer with ice ('bia sai nám-khɛ̌ng') to keep it chilled in the tropical heat; it is usually ordered by the bucket ('thǎng')."
+    },
+    {
+      "id": "20261206-3",
+      "thai": "ชนแก้ว",
+      "phonetic": "chon-kɛ̂ɛo",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "english": "to cheers / clink glasses",
+      "category": "action",
+      "example": {
+        "thai": "มาทุกคน ชนแก้วกันหน่อย",
+        "phonetic": "maa thúk-khon, chon-kɛ̂ɛo kan nɔ̀i",
+        "english": "Come on everyone, let's cheers!"
+      },
+      "note": "When drinking with seniors or respected peers, it's polite Thai custom to clink your glass slightly lower than theirs."
+    },
+    {
+      "id": "20261206-4",
+      "thai": "กับแกล้ม",
+      "phonetic": "kàp-klɛ̂ɛm",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "english": "drinking snacks / bar bites",
+      "category": "food",
+      "example": {
+        "thai": "มีเมนูกับแกล้มแนะนำไหมครับ",
+        "phonetic": "mii mee-nuu kàp-klɛ̂ɛm nɛ́-nam mǎi khráp",
+        "english": "Do you have any recommended bar snacks?"
+      },
+      "note": "Popular Thai 'kàp-klɛ̂ɛm' include spicy fried cashews, crispy chicken tendons (en-kài-thɔ̂ɔt), and fermented sausages."
+    },
+    {
+      "id": "20261206-5",
+      "thai": "สั่งเพิ่ม",
+      "phonetic": "sàng-phə̂əm",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "english": "to order more",
+      "category": "action",
+      "example": {
+        "thai": "อยากสั่งเพิ่มอีกสองขวดครับ",
+        "phonetic": "yàak sàng-phə̂əm ìik sɔ̌ɔng khùat khráp",
+        "english": "I'd like to order two more bottles, please."
+      },
+      "note": "Use 'sàng-phə̂əm' when catching the server's attention to add more drinks or bites to an existing table order."
+    }
+  ]
+}
