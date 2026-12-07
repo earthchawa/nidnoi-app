@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "theme": "Hiring a Maid & Cleaning Service",
+  "context": "Talking to a Cleaner",
+  "words": [
+    {
+      "id": "20261207-1",
+      "thai": "แม่บ้าน",
+      "phonetic": "mâe-bâan",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "english": "housekeeper / cleaner",
+      "category": "Noun",
+      "example": {
+        "thai": "วันนี้แม่บ้านมาได้กี่โมงครับ",
+        "phonetic": "wan-née mâe-bâan maa dâai gèe moong khráp",
+        "english": "What time can the housekeeper come today?"
+      },
+      "note": "In Thailand, 'แม่บ้าน' refers respectfully to condo cleaning staff, hourly freelance cleaners, or full-time maids."
+    },
+    {
+      "id": "20261207-2",
+      "thai": "กวาด",
+      "phonetic": "gwàat",
+      "tones": [
+        "low"
+      ],
+      "english": "to sweep",
+      "category": "Verb",
+      "example": {
+        "thai": "ช่วยกวาดระเบียงให้หน่อยครับ",
+        "phonetic": "chûai gwàat rá-biiang hâi nòi khráp",
+        "english": "Could you please sweep the balcony?"
+      },
+      "note": "Often paired with 'ถู' in everyday speech as 'กวาดบ้าน ถูบ้าน' (sweeping and mopping the home)."
+    },
+    {
+      "id": "20261207-3",
+      "thai": "ถู",
+      "phonetic": "thǔu",
+      "tones": [
+        "rising"
+      ],
+      "english": "to mop / to wipe clean",
+      "category": "Verb",
+      "example": {
+        "thai": "ช่วยถูพื้นห้องนอนด้วยครับ",
+        "phonetic": "chûai thǔu phʉ́ʉn hɔ̂ng-nɔɔn dûai khráp",
+        "english": "Please mop the bedroom floor as well."
+      },
+      "note": "'ถู' literally means to scrub or rub back and forth; combined with 'พื้น' (floor), it specifically means mopping."
+    },
+    {
+      "id": "20261207-4",
+      "thai": "ฝุ่น",
+      "phonetic": "fùn",
+      "tones": [
+        "low"
+      ],
+      "english": "dust",
+      "category": "Noun",
+      "example": {
+        "thai": "บนโต๊ะมีฝุ่นเยอะมาก",
+        "phonetic": "bon tó mee fùn yə́ mâak",
+        "english": "There is a lot of dust on the table."
+      },
+      "note": "A common word in urban Thailand, especially when asking cleaners to wipe down dusty balcony ledges or air intake grates."
+    },
+    {
+      "id": "20261207-5",
+      "thai": "ขยะ",
+      "phonetic": "khà-yà",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "english": "trash / garbage",
+      "category": "Noun",
+      "example": {
+        "thai": "รบกวนเอาขยะไปทิ้งให้ด้วยครับ",
+        "phonetic": "róp-guan ao khà-yà bpai thíng hâi dûai khráp",
+        "english": "Could you please take out the trash for me?"
+      },
+      "note": "In most modern Thai condominiums, trash must be taken to the dedicated 'ห้องทิ้งขยะ' (refuse room) on each residential floor."
+    }
+  ]
+}
