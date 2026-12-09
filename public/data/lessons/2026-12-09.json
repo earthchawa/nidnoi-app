@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "theme": "Getting Glasses at an Optician",
+  "context": "At the optician",
+  "words": [
+    {
+      "id": "20261209-1",
+      "thai": "แว่นตา",
+      "phonetic": "wên-dtaa",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "eyeglasses",
+      "category": "Noun",
+      "example": {
+        "thai": "อยากเปลี่ยนแว่นตาใหม่ครับ",
+        "phonetic": "yàak bplìan wên-dtaa mài khráp",
+        "english": "I would like to get new eyeglasses."
+      },
+      "note": "Informally, Thai speakers often shorten this word to just แว่น (wên)."
+    },
+    {
+      "id": "20261209-2",
+      "thai": "กรอบ",
+      "phonetic": "grɔ̀ɔp",
+      "tones": [
+        "low"
+      ],
+      "english": "frame",
+      "category": "Noun",
+      "example": {
+        "thai": "ขอดูกรอบอันนี้ได้ไหมครับ",
+        "phonetic": "khɔ̌ɔ duu grɔ̀ɔp an née dâi mǎi khráp",
+        "english": "May I take a look at this frame?"
+      },
+      "note": "กรอบ also means 'crispy' in food contexts, but at an optical shop it refers strictly to the spectacle frame."
+    },
+    {
+      "id": "20261209-3",
+      "thai": "เลนส์",
+      "phonetic": "leen",
+      "tones": [
+        "high"
+      ],
+      "english": "lens",
+      "category": "Noun",
+      "example": {
+        "thai": "มีเลนส์กรองแสงสีฟ้าไหมครับ",
+        "phonetic": "mii leen grɔɔng-sǎeng-sǐi-fáa mǎi khráp",
+        "english": "Do you have blue-light blocking lenses?"
+      },
+      "note": "A direct loanword from English pronounced with a high tone and an unpronounced final 's'."
+    },
+    {
+      "id": "20261209-4",
+      "thai": "วัดสายตา",
+      "phonetic": "wát-săai-dtaa",
+      "tones": [
+        "high",
+        "rising",
+        "mid"
+      ],
+      "english": "to have an eye exam",
+      "category": "Verb phrase",
+      "example": {
+        "thai": "ขอวัดสายตาก่อนได้ไหมครับ",
+        "phonetic": "khɔ̌ɔ wát-săai-dtaa gɔ̀ɔn dâi mǎi khráp",
+        "english": "Can I have my eyesight tested first?"
+      },
+      "note": "Most optical retail chains across Thailand offer free computerized vision testing on the spot."
+    },
+    {
+      "id": "20261209-5",
+      "thai": "มัว",
+      "phonetic": "muaa",
+      "tones": [
+        "mid"
+      ],
+      "english": "blurry",
+      "category": "Adjective",
+      "example": {
+        "thai": "มองไกลๆ แล้วรู้สึกมัว",
+        "phonetic": "mɔɔng glai-glai láaeo rúu-sʉ̀k muaa",
+        "english": "Looking into the distance feels blurry."
+      },
+      "note": "Often paired with eyes as ตามัว (dtaa-muaa) when explaining cloudy or blurred vision to an optometrist."
+    }
+  ]
+}
