@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-10",
+  "theme": "At a Pet Shop",
+  "context": "At a pet shop",
+  "words": [
+    {
+      "id": "20261210-1",
+      "thai": "อาหารสัตว์",
+      "phonetic": "aa-hǎan-sàt",
+      "tones": [
+        "mid",
+        "rising",
+        "low"
+      ],
+      "english": "pet food",
+      "category": "Noun",
+      "example": {
+        "thai": "มีอาหารสัตว์สูตรแมวโตไหมครับ",
+        "phonetic": "mii aa-hǎan-sàt sùut mææw-too mǎi khráp",
+        "english": "Do you have adult cat pet food?"
+      },
+      "note": "You can replace 'สัตว์' (pet/animal) with specific animals like 'อาหารแมว' (cat food) or 'อาหารหมา' (dog food)."
+    },
+    {
+      "id": "20261210-2",
+      "thai": "ทรายแมว",
+      "phonetic": "saai-mææw",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "cat litter",
+      "category": "Noun",
+      "example": {
+        "thai": "ทรายแมวยี่ห้อนี้เก็บกลิ่นดีมาก",
+        "phonetic": "saai-mææw yîi-hɔ̂ɔ níi kèp klìn dii máak",
+        "english": "This brand of cat litter controls odor very well."
+      },
+      "note": "Tofu litter (ทรายแมวเต้าหู้) is extremely popular in Thai condo residences because it is flushable."
+    },
+    {
+      "id": "20261210-3",
+      "thai": "แชมพู",
+      "phonetic": "chæm-phuu",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "shampoo",
+      "category": "Noun",
+      "example": {
+        "thai": "แชมพูนี้ใช้กับลูกแมวได้ไหมครับ",
+        "phonetic": "chæm-phuu níi chái kàp lûuk-mææw dâi mǎi khráp",
+        "english": "Can this shampoo be used on kittens?"
+      },
+      "note": "To specify pet shampoo, add 'สำหรับสัตว์เลี้ยง' (for pets) or 'สำหรับสุนัข' (for dogs)."
+    },
+    {
+      "id": "20261210-4",
+      "thai": "ของเล่น",
+      "phonetic": "khɔ̌ɔng-lên",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "english": "toy",
+      "category": "Noun",
+      "example": {
+        "thai": "แมวชอบเล่นของเล่นอันนี้มาก",
+        "phonetic": "mææw chɔ̂ɔp lên khɔ̌ɔng-lên an níi máak",
+        "english": "The cat really likes playing with this toy."
+      },
+      "note": "'ของเล่น' is used for both children's toys and pet toys depending on the context."
+    },
+    {
+      "id": "20261210-5",
+      "thai": "กรง",
+      "phonetic": "krong",
+      "tones": [
+        "mid"
+      ],
+      "english": "pet crate / cage",
+      "category": "Noun",
+      "example": {
+        "thai": "อยากได้กรงขนาดใหญ่สำหรับเดินทาง",
+        "phonetic": "yàak dâi krong khà-nàat yài sǎm-ràp dœœn-thaang",
+        "english": "I would like a large crate for traveling."
+      },
+      "note": "Thais distinguish hard plastic travel crates (กรง) from soft fabric carriers (กระเป๋า)."
+    }
+  ]
+}
