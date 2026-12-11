@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "theme": "Shopping for Shoes",
+  "context": "At the shoe store",
+  "words": [
+    {
+      "id": "20261211-1",
+      "thai": "ลอง",
+      "phonetic": "lɔɔng",
+      "tones": [
+        "mid"
+      ],
+      "english": "to try on",
+      "category": "Verb",
+      "example": {
+        "thai": "ขอลองคู่นี้ได้ไหมครับ",
+        "phonetic": "khɔ̌ɔ lɔɔng khûu níi dâi mǎi khráp",
+        "english": "May I try this pair on?"
+      },
+      "note": "Saying 'ขอลอง' (khɔ̌ɔ lɔɔng) before stepping into a display shoe is polite etiquette in Thai shops and prompts staff to assist you."
+    },
+    {
+      "id": "20261211-2",
+      "thai": "ไซส์",
+      "phonetic": "sái",
+      "tones": [
+        "high"
+      ],
+      "english": "size",
+      "category": "Noun",
+      "example": {
+        "thai": "มีไซส์สี่สิบสองไหมครับ",
+        "phonetic": "mii sái sìi-sìp-sɔ̌ɔng mǎi khráp",
+        "english": "Do you have size 42?"
+      },
+      "note": "Most shoe stores in Thailand use European shoe sizes (EU 38–45). State the number directly after 'ไซส์'."
+    },
+    {
+      "id": "20261211-3",
+      "thai": "คับ",
+      "phonetic": "kháp",
+      "tones": [
+        "high"
+      ],
+      "english": "tight (ill-fitting)",
+      "category": "Adjective",
+      "example": {
+        "thai": "คู่นี้คับไปหน่อยครับ",
+        "phonetic": "khûu níi kháp pai nɔ̀i khráp",
+        "english": "This pair is a bit too tight."
+      },
+      "note": "'คับ' refers specifically to wearables like shoes and clothing pinching or fitting too tightly on your body."
+    },
+    {
+      "id": "20261211-4",
+      "thai": "หลวม",
+      "phonetic": "lǔam",
+      "tones": [
+        "rising"
+      ],
+      "english": "loose (ill-fitting)",
+      "category": "Adjective",
+      "example": {
+        "thai": "เดินแล้วหลวมนิดนึง",
+        "phonetic": "dəən lɛ́ɛo lǔam nít-nʉng",
+        "english": "When I walk, it feels a bit loose."
+      },
+      "note": "The exact opposite of 'คับ'. If the shoe slips off your heel, tell the clerk 'หลวมไป' (too loose) to ask for a smaller size."
+    },
+    {
+      "id": "20261211-5",
+      "thai": "ผ้าใบ",
+      "phonetic": "phâa-bai",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "sneakers, canvas shoes",
+      "category": "Noun",
+      "example": {
+        "thai": "อยากได้รองเท้าผ้าใบใส่สบาย",
+        "phonetic": "yàak dâi rɔɔng-tháo phâa-bai sài sà-baai",
+        "english": "I want comfortable sneakers to wear."
+      },
+      "note": "Short for 'รองเท้าผ้าใบ' (rɔɔng-tháo phâa-bai). This covers everyday trainers, running shoes, and canvas sneakers."
+    }
+  ]
+}
