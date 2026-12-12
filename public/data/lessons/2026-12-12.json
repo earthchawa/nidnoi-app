@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "theme": "Buying Plants & Gardening",
+  "context": "At a plant nursery",
+  "words": [
+    {
+      "id": "20261212-1",
+      "thai": "ต้นไม้",
+      "phonetic": "dtôn-mái",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "english": "plant / tree",
+      "category": "noun",
+      "example": {
+        "thai": "ต้นไม้ ชนิด นี้ ปลูก ใน ห้อง ได้ ไหม ครับ",
+        "phonetic": "dtôn-mái chá-nít níi bplùuk nai hɔ̂ng dâi mǎi khráp",
+        "english": "Can this type of plant be grown indoors?"
+      },
+      "note": "Thai uses 'ต้นไม้' broadly for everything from small indoor potted flora to large garden trees."
+    },
+    {
+      "id": "20261212-2",
+      "thai": "กระถาง",
+      "phonetic": "grà-thǎang",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "english": "plant pot / flowerpot",
+      "category": "noun",
+      "example": {
+        "thai": "ขอ เปลี่ยน เป็น กระถาง เซรามิก ได้ ไหม ครับ",
+        "phonetic": "khɔ̌ɔ bplìan bpen grà-thǎang see-raa-mík dâi mǎi khráp",
+        "english": "Can I switch this to a ceramic pot?"
+      },
+      "note": "Most plants at Thai markets come in black plastic starter pots; shops usually sell terracotta (ดินเผา) and ceramic (เซรามิก) pots separately."
+    },
+    {
+      "id": "20261212-3",
+      "thai": "แดด",
+      "phonetic": "dàet",
+      "tones": [
+        "low"
+      ],
+      "english": "sunlight / sunshine",
+      "category": "noun",
+      "example": {
+        "thai": "ต้น นี้ ชอบ แดด หรือ ชอบ ร่ม ครับ",
+        "phonetic": "dtôn níi chɔ̂ɔp dàet rʉ̌ʉ chɔ̂ɔp rôm khráp",
+        "english": "Does this plant prefer direct sunlight or shade?"
+      },
+      "note": "Ask vendors if a plant needs 'แดดจัด' (full scorching sun) or 'แดดรำไร' (filtered/indirect light), especially for condo balconies."
+    },
+    {
+      "id": "20261212-4",
+      "thai": "รดน้ำ",
+      "phonetic": "rót-nám",
+      "tones": [
+        "high",
+        "high"
+      ],
+      "english": "to water (plants)",
+      "category": "verb",
+      "example": {
+        "thai": "ต้อง รดน้ำ สัปดาห์ ละ กี่ ครั้ง ครับ",
+        "phonetic": "dtɔ̂ng rót-nám sàp-daa lá gìi khráng khráp",
+        "english": "How many times a week do I need to water it?"
+      },
+      "note": "Literally 'pour water'. Due to high heat and humidity in Thailand, asking about watering frequency prevents root rot."
+    },
+    {
+      "id": "20261212-5",
+      "thai": "ปุ๋ย",
+      "phonetic": "pǔi",
+      "tones": [
+        "rising"
+      ],
+      "english": "fertilizer / plant food",
+      "category": "noun",
+      "example": {
+        "thai": "ควร ใส่ ปุ๋ย บ่อย แค่ไหน ครับ",
+        "phonetic": "khuan sài pǔi bɔ̀y khâae-nǎi khráp",
+        "english": "How often should I apply fertilizer?"
+      },
+      "note": "You will commonly encounter slow-release yellow beads called 'ปุ๋ยละลายช้า' (often referred to by the brand name Osmocote)."
+    }
+  ]
+}
