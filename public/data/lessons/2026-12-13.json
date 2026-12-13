@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "theme": "Ordering Isaan Food",
+  "context": "At an Isaan restaurant",
+  "words": [
+    {
+      "id": "20261213-1",
+      "thai": "ส้มตำ",
+      "phonetic": "sôm-dtam",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "green papaya salad",
+      "category": "noun",
+      "example": {
+        "thai": "ขอกินส้มตำรสแซ่บๆ หน่อยครับ",
+        "phonetic": "khǎaw gin sôm-dtam rót sâap sâap nàaw-i khráp",
+        "english": "I would like a really flavorful, spicy papaya salad, please."
+      },
+      "note": "\"แซ่บ\" (sâap) is the famous Isaan dialect word for deeply flavorful, delicious, and spicy."
+    },
+    {
+      "id": "20261213-2",
+      "thai": "ปลาร้า",
+      "phonetic": "bplaa-ráa",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "english": "fermented fish seasoning",
+      "category": "noun",
+      "example": {
+        "thai": "จานนี้ไม่เอาปลาร้านะครับ",
+        "phonetic": "jaan née mâi ao bplaa-ráa ná khráp",
+        "english": "For this dish, please do not include fermented fish."
+      },
+      "note": "Vendors often ask if you eat it. If you prefer the milder central-Thai style with dried shrimp, ask for \"ตำไทย\" (dtam-thai)."
+    },
+    {
+      "id": "20261213-3",
+      "thai": "ข้าวเหนียว",
+      "phonetic": "khâao-nǐao",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "english": "sticky rice",
+      "category": "noun",
+      "example": {
+        "thai": "เอาข้าวเหนียวสองกระติบครับ",
+        "phonetic": "ao khâao-nǐao sǎawng grà-dtìp khráp",
+        "english": "I will take two small bamboo baskets of sticky rice, please."
+      },
+      "note": "Sticky rice is traditionally eaten by pinching a small bite-sized ball with your fingers and dipping it into meat or salad juices."
+    },
+    {
+      "id": "20261213-4",
+      "thai": "ไก่ย่าง",
+      "phonetic": "gài-yâang",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "english": "grilled chicken",
+      "category": "noun",
+      "example": {
+        "thai": "ไก่ย่างเอาเฉพาะส่วนน่องได้ไหมครับ",
+        "phonetic": "gài-yâang ao chà-pháw sùan nâwng dâai mǎi khráp",
+        "english": "For the grilled chicken, can I get only drumstick portions?"
+      },
+      "note": "Stalls usually sell grilled chicken in halves (ครึ่งตัว), wholes (ทั้งตัว), or as single skewers of wings and drumsticks."
+    },
+    {
+      "id": "20261213-5",
+      "thai": "คอหมูย่าง",
+      "phonetic": "khoo-mǔu-yâang",
+      "tones": [
+        "mid",
+        "rising",
+        "falling"
+      ],
+      "english": "grilled pork neck",
+      "category": "noun",
+      "example": {
+        "thai": "ขอคอหมูย่างแบบมันน้อยครับ",
+        "phonetic": "khǎaw khoo-mǔu-yâang bàap man náawi khráp",
+        "english": "I'd like grilled pork neck with less fat, please."
+      },
+      "note": "Pork neck is naturally marbled and tender; specify \"มันน้อย\" (man náawi) if you prefer a leaner slice."
+    }
+  ]
+}
