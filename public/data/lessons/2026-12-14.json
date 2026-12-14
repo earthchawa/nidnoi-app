@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "theme": "At a Phone Repair Shop",
+  "context": "At a repair shop",
+  "words": [
+    {
+      "id": "20261214-1",
+      "thai": "หน้าจอ",
+      "phonetic": "nâa-jɔɔ",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "screen / display",
+      "category": "Noun",
+      "example": {
+        "thai": "ทำมือถือตก หน้าจอเลยแตกครับ",
+        "phonetic": "tham meuu-thʉ̌ʉ dtòk, nâa-jɔɔ looei dtɛ̀ɛk khráp",
+        "english": "I dropped my phone, so the screen cracked."
+      },
+      "note": "Refers specifically to the display panel on electronic devices like phones, tablets, or laptops."
+    },
+    {
+      "id": "20261214-2",
+      "thai": "แตก",
+      "phonetic": "dtɛ̀ɛk",
+      "tones": [
+        "low"
+      ],
+      "english": "cracked / shattered",
+      "category": "Adjective",
+      "example": {
+        "thai": "กระจกข้างนอกแตก แต่สัมผัสได้ปกติ",
+        "phonetic": "grà-jòk khâang-nɔ̂ɔk dtɛ̀ɛk, dtɛ̀ɛ sǎm-phàt dâai bpòk-gà-dtì",
+        "english": "The outer glass is cracked, but the touch response works normally."
+      },
+      "note": "Used specifically for glass, ceramics, and rigid materials that crack or shatter."
+    },
+    {
+      "id": "20261214-3",
+      "thai": "แบตเสื่อม",
+      "phonetic": "bɛ̀t-sʉ̀am",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "english": "degraded battery / worn-out battery",
+      "category": "Verb phrase",
+      "example": {
+        "thai": "แบตเสื่อมแล้ว ใช้ได้ไม่ถึงสองชั่วโมง",
+        "phonetic": "bɛ̀t-sʉ̀am lɛ́ɛo, chái dâai mâi thʉ̌ng sɔ̌ɔng chûa-moong",
+        "english": "The battery is degraded; it doesn't even last two hours."
+      },
+      "note": "'เสื่อม' means deteriorated over time; use this when your phone's battery health has dropped significantly."
+    },
+    {
+      "id": "20261214-4",
+      "thai": "ดับ",
+      "phonetic": "dàp",
+      "tones": [
+        "low"
+      ],
+      "english": "to shut down / go black",
+      "category": "Verb",
+      "example": {
+        "thai": "เครื่องดับเองบ่อยมาก จอมืดไปเลย",
+        "phonetic": "khrʉ̂ang dàp eeng bɔ̀i mâak, jɔɔ mʉ̂ʉt bpai looei",
+        "english": "The phone shuts down on its own very often and the screen goes completely black."
+      },
+      "note": "Unlike intentional powering off ('ปิดเครื่อง'), 'ดับ' implies the device abruptly turned off by itself."
+    },
+    {
+      "id": "20261214-5",
+      "thai": "ประกัน",
+      "phonetic": "bprà-gan",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "english": "warranty / guarantee",
+      "category": "Noun",
+      "example": {
+        "thai": "อะไหล่ชิ้นนี้ มีประกันกี่เดือนครับ",
+        "phonetic": "à-lài chín níi, mii bprà-gan gìi dʉan khráp",
+        "english": "How many months of warranty does this spare part come with?"
+      },
+      "note": "Third-party repair stalls in malls like Fortune Town or MBK typically offer 1- to 3-month shop warranties on replacement parts."
+    }
+  ]
+}
