@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-16",
+  "theme": "Navigating in a Taxi",
+  "context": "In a taxi",
+  "words": [
+    {
+      "id": "20261216-1",
+      "thai": "มิเตอร์",
+      "phonetic": "mí-dtôoe",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "english": "meter (taxi meter)",
+      "category": "noun",
+      "example": {
+        "thai": "รบกวนกดมิเตอร์ด้วยครับ",
+        "phonetic": "róp-guan gòt mí-dtôoe dûay khráp",
+        "english": "Please turn on the meter."
+      },
+      "note": "Taxis in Bangkok are legally required to use the meter. If a driver insists on an inflated flat rate, it is completely acceptable to step out and wave down the next cab."
+    },
+    {
+      "id": "20261216-2",
+      "thai": "ซอย",
+      "phonetic": "saawy",
+      "tones": [
+        "mid"
+      ],
+      "english": "soi (alley / side street)",
+      "category": "noun",
+      "example": {
+        "thai": "เข้าซอยสุขุมวิทสิบเอ็ดเลยครับ",
+        "phonetic": "khâo saawy sù-khǔm-wít sìp-èt looei khráp",
+        "english": "Go right into Sukhumvit Soi 11, please."
+      },
+      "note": "Major roads (thanon) branch into numbered side streets called 'soi'. Odd numbers run along one side and even numbers along the other."
+    },
+    {
+      "id": "20261216-3",
+      "thai": "ไฟแดง",
+      "phonetic": "fai-daaeng",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "traffic light (red light)",
+      "category": "noun",
+      "example": {
+        "thai": "ผมลงหลังไฟแดงได้ครับ",
+        "phonetic": "phǒm long lǎng fai-daaeng dâai khráp",
+        "english": "I can get out right after the traffic light."
+      },
+      "note": "Thais commonly refer to traffic lights as 'fai daaeng' (red light) or 'fai khǐao' (green light), rather than the formal term 'fai jà-raa-jaawn'."
+    },
+    {
+      "id": "20261216-4",
+      "thai": "ทางลัด",
+      "phonetic": "thaang-lát",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "english": "shortcut",
+      "category": "noun",
+      "example": {
+        "thai": "ไปทางลัดจะเร็วกว่าไหมครับ",
+        "phonetic": "bpai thaang-lát jà reo gwàa mǎi khráp",
+        "english": "Will taking the shortcut be faster?"
+      },
+      "note": "Experienced drivers know interconnected back-sois that bypass jammed main arteries. Asking about a 'thaang-lát' shows you know how Thai roads work."
+    },
+    {
+      "id": "20261216-5",
+      "thai": "กลับรถ",
+      "phonetic": "glàp-rót",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "english": "to make a U-turn",
+      "category": "verb",
+      "example": {
+        "thai": "ต้องกลับรถใต้สะพานใช่ไหมครับ",
+        "phonetic": "dtâawng glàp-rót dtâai sà-phaan châi mǎi khráp",
+        "english": "Do we need to make a U-turn under the bridge?"
+      },
+      "note": "Because Bangkok boulevards have long central dividers without direct right turns, U-turn flyovers and underpasses (chùt glàp rót) are essential navigation points."
+    }
+  ]
+}
