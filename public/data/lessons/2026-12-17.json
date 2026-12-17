@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "theme": "Fixing a Flat Tire",
+  "context": "At a tire repair shop",
+  "words": [
+    {
+      "id": "20261217-1",
+      "thai": "ยางแบน",
+      "phonetic": "yaang baen",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "flat tire",
+      "category": "Noun",
+      "example": {
+        "thai": "ยางหลังแบน ช่วยดูให้หน่อยครับ",
+        "phonetic": "yaang lǎng baen, chûuay duu hâi nɔ̀ɔi khráp",
+        "english": "The rear tire is flat, could you please take a look?"
+      },
+      "note": "Roadside repair stalls with a small air compressor outside typically display a sign saying 'ปะยาง' (tire patching)."
+    },
+    {
+      "id": "20261217-2",
+      "thai": "ตะปู",
+      "phonetic": "dtà-bpuu",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "english": "nail",
+      "category": "Noun",
+      "example": {
+        "thai": "เหมือนจะเหยียบตะปูมาครับ",
+        "phonetic": "mǔuean jà yìap dtà-bpuu maa khráp",
+        "english": "It seems like I ran over a nail."
+      },
+      "note": "Dropped construction nails on the shoulder of the road are the most common cause of punctures for motorbikes in Thailand."
+    },
+    {
+      "id": "20261217-3",
+      "thai": "ปะ",
+      "phonetic": "bpà",
+      "tones": [
+        "low"
+      ],
+      "english": "to patch (a puncture)",
+      "category": "Verb",
+      "example": {
+        "thai": "แผลแบบนี้ปะได้ไหมครับ",
+        "phonetic": "phǎae bɛ̀ɛp níi bpà dâi mǎi khráp",
+        "english": "Can a puncture like this be patched?"
+      },
+      "note": "Quick tubeless tire plugs cost around 50–100 baht and take under five minutes to install."
+    },
+    {
+      "id": "20261217-4",
+      "thai": "ยางใน",
+      "phonetic": "yaang-nai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "inner tube",
+      "category": "Noun",
+      "example": {
+        "thai": "ถ้าปะไม่อยู่ เปลี่ยนยางในเลยครับ",
+        "phonetic": "thâa bpà mâi yùu, bplìian yaang-nai looei khráp",
+        "english": "If the patch won't hold, please just replace the inner tube."
+      },
+      "note": "Older or spoke-wheel scooters use an inner tube, while modern alloy-wheel scooters are tubeless (ยางเรเดียล)."
+    },
+    {
+      "id": "20261217-5",
+      "thai": "เติมลม",
+      "phonetic": "dtoom-lom",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "to inflate / add air",
+      "category": "Verb phrase",
+      "example": {
+        "thai": "ช่วยเติมลมล้อหน้าด้วยครับ",
+        "phonetic": "chûuay dtoom lom lɔ́ɔ nâa dûuay khráp",
+        "english": "Please add air to the front tire as well."
+      },
+      "note": "Most PTT and Bangchak petrol stations offer free digital tire inflation machines labeled 'จุดเติมลม'."
+    }
+  ]
+}
