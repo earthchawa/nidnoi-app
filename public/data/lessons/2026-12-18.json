@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-18",
+  "theme": "At a Muay Thai Gym",
+  "context": "At a Muay Thai gym",
+  "words": [
+    {
+      "id": "20261218-1",
+      "thai": "นวม",
+      "phonetic": "nuam",
+      "tones": [
+        "mid"
+      ],
+      "english": "boxing gloves",
+      "category": "noun",
+      "example": {
+        "thai": "ขอยืม นวม ขนาด สิบสอง ออนซ์ ได้ ไหม ครับ",
+        "phonetic": "kʰɔ̌ɔ-yʉʉm nuam kʰà-nàat sìp-sɔ̌ɔŋ ɔɔn dâi mǎi kʰráp",
+        "english": "Can I borrow 12-ounce boxing gloves, please?"
+      },
+      "note": "Muay Thai gyms use ounce sizes (ออนซ์ - ɔɔn), typically 10 to 14 oz for pad work and training."
+    },
+    {
+      "id": "20261218-2",
+      "thai": "พันมือ",
+      "phonetic": "pʰan-mʉʉ",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "to wrap hands, hand wraps",
+      "category": "verb",
+      "example": {
+        "thai": "ช่วย พันมือ ให้ ผม ก่อน ได้ ไหม ครับ",
+        "phonetic": "chûay pʰan-mʉʉ hâi pʰǒm gɔ̀ɔn dâi mǎi kʰráp",
+        "english": "Could you help wrap my hands first, please?"
+      },
+      "note": "Trainers (ครูมวย - khruu muay) are always happy to help beginners wrap their hands securely to prevent wrist injuries."
+    },
+    {
+      "id": "20261218-3",
+      "thai": "ล่อเป้า",
+      "phonetic": "lɔ̂ɔ-bpâo",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "english": "pad work, to hold pads",
+      "category": "verb",
+      "example": {
+        "thai": "ครู ครับ วันนี้ ขอ ล่อเป้า สาม ยก นะ ครับ",
+        "phonetic": "kʰruu kʰráp wan-níi kʰɔ̌ɔ lɔ̂ɔ-bpâo sǎam yók ná kʰráp",
+        "english": "Trainer, can I do three rounds of pad work today?"
+      },
+      "note": "Literally 'to lure the target', this refers to the intense 1-on-1 rounds hitting Thai pads held by your trainer."
+    },
+    {
+      "id": "20261218-4",
+      "thai": "เตะ",
+      "phonetic": "dtè",
+      "tones": [
+        "low"
+      ],
+      "english": "to kick",
+      "category": "verb",
+      "example": {
+        "thai": "บิด สะโพก เวลา เตะ ด้วย ครับ",
+        "phonetic": "bìt sà-pʰôok wee-laa dtè dûay kʰráp",
+        "english": "Turn your hips when kicking as well."
+      },
+      "note": "You will hear trainers shout 'เตะ! เตะ!' during pad work, often reminding you to rotate your hips (บิดสะโพก)."
+    },
+    {
+      "id": "20261218-5",
+      "thai": "การ์ด",
+      "phonetic": "gâat",
+      "tones": [
+        "falling"
+      ],
+      "english": "guard, fighting stance",
+      "category": "noun",
+      "example": {
+        "thai": "ยก การ์ด สูง ๆ อย่า ตก นะ",
+        "phonetic": "yók gâat sǔuŋ-sǔuŋ yàa dtòk ná",
+        "english": "Keep your guard high, don't drop it!"
+      },
+      "note": "The gym cue 'การ์ดอย่าตก' (don't drop your guard) is a famous idiom in Thailand meaning 'stay vigilant' in daily life."
+    }
+  ]
+}
