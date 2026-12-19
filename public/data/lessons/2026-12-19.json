@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-19",
+  "theme": "At a Fresh Seafood Market",
+  "context": "At a seafood market",
+  "words": [
+    {
+      "id": "20261219-1",
+      "thai": "กุ้งแม่น้ำ",
+      "phonetic": "kûng-mɛ̂ɛ-náam",
+      "tones": [
+        "falling",
+        "falling",
+        "high"
+      ],
+      "english": "river prawn",
+      "category": "Seafood",
+      "example": {
+        "thai": "กุ้งแม่น้ำ ขอสามตัวใหญ่ครับ",
+        "phonetic": "kûng-mɛ̂ɛ-náam, khɔ̌ɔ sǎam tua yài khráp",
+        "english": "For the river prawns, I'd like three large ones, please."
+      },
+      "note": "Giant river prawns are prized in Thailand for their rich, custardy head fat (มันกุ้ง - man kûng), which locals mix over jasmine rice."
+    },
+    {
+      "id": "20261219-2",
+      "thai": "ปูม้า",
+      "phonetic": "puu-máa",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "english": "blue swimming crab",
+      "category": "Seafood",
+      "example": {
+        "thai": "ปูม้าคิดราคายังไงครับ",
+        "phonetic": "puu-máa khít raa-khaa yang-ngai khráp",
+        "english": "How do you charge for the blue swimming crab?"
+      },
+      "note": "Unlike mud crab (ปูดำ), blue swimming crab has a softer shell and tender, sweet meat that is usually eaten steamed."
+    },
+    {
+      "id": "20261219-3",
+      "thai": "ปลาหมึก",
+      "phonetic": "plaa-mʉ̀k",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "english": "squid",
+      "category": "Seafood",
+      "example": {
+        "thai": "เอาปลาหมึกสองตัวนี้ครับ",
+        "phonetic": "ao plaa-mʉ̀k sɔ̌ɔng tua níi khráp",
+        "english": "I'll take these two squids, please."
+      },
+      "note": "Look for translucent flesh and clear eyes when selecting squid from market ice trays; cloudy skin indicates it is less fresh."
+    },
+    {
+      "id": "20261219-4",
+      "thai": "นึ่ง",
+      "phonetic": "nʉ̂ng",
+      "tones": [
+        "falling"
+      ],
+      "english": "to steam",
+      "category": "Cooking method",
+      "example": {
+        "thai": "ให้ที่ร้านนึ่งให้ได้ไหมครับ",
+        "phonetic": "hâi thîi-ráan nʉ̂ng hâi dâai mǎi khráp",
+        "english": "Can the shop steam it for me?"
+      },
+      "note": "Most coastal and wet market stalls offer an on-site cooking service (บริการปรุง) for a small fee of 20–30 baht."
+    },
+    {
+      "id": "20261219-5",
+      "thai": "เผา",
+      "phonetic": "phǎo",
+      "tones": [
+        "rising"
+      ],
+      "english": "to char-grill",
+      "category": "Cooking method",
+      "example": {
+        "thai": "กุ้งทั้งหมดช่วยเผาให้ด้วยครับ",
+        "phonetic": "kûng tháng-mòt chûai phǎo hâi dûai khráp",
+        "english": "Please char-grill all the prawns for me as well."
+      },
+      "note": "'เผา' implies grilling seafood whole in its shell over an open charcoal fire, giving it a distinct smoky aroma."
+    }
+  ]
+}
