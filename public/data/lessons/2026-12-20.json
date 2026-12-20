@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "theme": "First Aid & Wound Care at a Pharmacy",
+  "context": "At the pharmacy",
+  "words": [
+    {
+      "id": "20261220-1",
+      "thai": "แผล",
+      "phonetic": "phlǎe",
+      "tones": [
+        "rising"
+      ],
+      "english": "wound / cut / scrape",
+      "category": "Noun",
+      "example": {
+        "thai": "หกล้ม มีแผลถลอกที่หัวเข่าครับ",
+        "phonetic": "hòk-lóm mii phlǎe thà-lɔ̀ɔk thîi hǔa-khào khráp",
+        "english": "I fell down and have a scraped knee."
+      },
+      "note": "Most Thai community pharmacies can handle minor wound cleaning on-site if you need immediate first aid."
+    },
+    {
+      "id": "20261220-2",
+      "thai": "น้ำเกลือ",
+      "phonetic": "nám-klʉʉa",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "english": "normal saline solution",
+      "category": "Noun",
+      "example": {
+        "thai": "ใช้น้ำเกลือเช็ดทำความสะอาดแผลได้ไหมครับ",
+        "phonetic": "chái nám-klʉʉa chét tham-khwaam-sà-àat phlǎe dâi mǎi khráp",
+        "english": "Can I use saline solution to clean the wound?"
+      },
+      "note": "Normal saline (NSS 0.9%) is sold in huge volumes at Thai pharmacies and 7-Elevens; it is preferred over alcohol because it does not damage healing tissue."
+    },
+    {
+      "id": "20261220-3",
+      "thai": "สำลี",
+      "phonetic": "sǎm-lii",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "english": "cotton wool / cotton balls",
+      "category": "Noun",
+      "example": {
+        "thai": "เอาสำลีก้อนกลมหนึ่งห่อครับ",
+        "phonetic": "ao sǎm-lii kɔ̂ɔn-klom nʉ̀ng hɔ̀ɔ khráp",
+        "english": "I'll take one pack of cotton balls, please."
+      },
+      "note": "Cotton is sold either as round balls (สำลีก้อน) or square flat pads (สำลีแผ่น); both are found in the first-aid section."
+    },
+    {
+      "id": "20261220-4",
+      "thai": "ผ้าพันแผล",
+      "phonetic": "phâa-phan-phlǎe",
+      "tones": [
+        "falling",
+        "mid",
+        "rising"
+      ],
+      "english": "bandage / gauze roll",
+      "category": "Noun",
+      "example": {
+        "thai": "ช่วยแนะนำผ้าพันแผลแบบยืดหยุ่นหน่อยครับ",
+        "phonetic": "chûai náe-nam phâa-phan-phlǎe bɛ̀ɛp yʉ̂ʉt-yùn nɔ̀i khráp",
+        "english": "Could you recommend an elastic bandage, please?"
+      },
+      "note": "Adding แบบยืด (bɛ̀ɛp yʉ̂ʉt) specifies an elastic crepe bandage, handy for sprains or securing dressings on joints."
+    },
+    {
+      "id": "20261220-5",
+      "thai": "แสบ",
+      "phonetic": "sàep",
+      "tones": [
+        "low"
+      ],
+      "english": "to sting / to burn (sensation)",
+      "category": "Verb",
+      "example": {
+        "thai": "ตัวนี้ทาแล้วไม่แสบใช่ไหมครับ",
+        "phonetic": "tua-níi thaa láeo mâi sàep châi mǎi khráp",
+        "english": "This one doesn't sting when applied, right?"
+      },
+      "note": "A very useful word when discussing antiseptic sprays or creams; you can ask 'แสบไหม' (Does it sting?) before letting someone clean a scrape."
+    }
+  ]
+}
