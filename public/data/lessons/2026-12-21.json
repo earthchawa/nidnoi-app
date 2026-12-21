@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-21",
+  "theme": "At a Florist / Flower Shop",
+  "context": "At a flower shop",
+  "words": [
+    {
+      "id": "20261221-1",
+      "thai": "ดอกไม้",
+      "phonetic": "dɔ̀ɔk-máai",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "english": "flower / flowers",
+      "category": "Noun",
+      "example": {
+        "thai": "ร้านนี้มีดอกไม้สีขาวไหมครับ",
+        "phonetic": "ráan née mee dɔ̀ɔk-máai sěe kǎao kráp",
+        "english": "Does this shop have white flowers?"
+      },
+      "note": "In Thai, most specific flower names begin with the prefix 'ดอก' (dɔ̀ɔk), such as ดอกบัว (lotus) or ดอกมะลิ (jasmine)."
+    },
+    {
+      "id": "20261221-2",
+      "thai": "ช่อ",
+      "phonetic": "chɔ̂ɔ",
+      "tones": [
+        "falling"
+      ],
+      "english": "bouquet / bunch",
+      "category": "Noun / Classifier",
+      "example": {
+        "thai": "อยากได้ช่อเล็กๆ สำหรับวันเกิดครับ",
+        "phonetic": "yàak dâai chɔ̂ɔ lék lék sǎm-ràp wan-gèet kráp",
+        "english": "I'd like a small bouquet for a birthday."
+      },
+      "note": "'ช่อ' functions both as the word for bouquet and as the counter word for bunches of flowers or cluster fruits."
+    },
+    {
+      "id": "20261221-3",
+      "thai": "จัด",
+      "phonetic": "jàt",
+      "tones": [
+        "low"
+      ],
+      "english": "to arrange / put together",
+      "category": "Verb",
+      "example": {
+        "thai": "ช่วยจัดโทนสีชมพูให้หน่อยได้ไหมครับ",
+        "phonetic": "chûay jàt thoon sěe chom-phoo hâi nɔ̀y dâai mái kráp",
+        "english": "Could you please arrange it in pink tones?"
+      },
+      "note": "Use 'จัด' (arrange) whenever requesting a florist to assemble a custom arrangement according to colors or budget."
+    },
+    {
+      "id": "20261221-4",
+      "thai": "กุหลาบ",
+      "phonetic": "gù-làap",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "english": "rose",
+      "category": "Noun",
+      "example": {
+        "thai": "เอากุหลาบแดงสิบดอกครับ",
+        "phonetic": "ao gù-làap daaeng sìp dɔ̀ɔk kráp",
+        "english": "I will take ten red roses, please."
+      },
+      "note": "When counting loose stems of flowers, use the classifier 'ดอก' (dɔ̀ɔk) right after the number."
+    },
+    {
+      "id": "20261221-5",
+      "thai": "แจกัน",
+      "phonetic": "jaae-gan",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "vase",
+      "category": "Noun",
+      "example": {
+        "thai": "จัดใส่แจกันอันนี้ให้หน่อยครับ",
+        "phonetic": "jàt sài jaae-gan an née hâi nɔ̀y kráp",
+        "english": "Please arrange them into this vase."
+      },
+      "note": "Most local flower vendors will happily arrange stems directly into a vase if you bring your own or purchase one in the store."
+    }
+  ]
+}
