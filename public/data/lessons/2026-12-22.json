@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-22",
+  "theme": "Lost Property & Police Reports",
+  "context": "Lost and found",
+  "words": [
+    {
+      "id": "20261222-1",
+      "thai": "หาย",
+      "phonetic": "hǎai",
+      "tones": [
+        "rising"
+      ],
+      "english": "lost / missing",
+      "category": "Verb",
+      "example": {
+        "thai": "พาสปอร์ตผมหายครับ",
+        "phonetic": "phâat-sà-bpàwt phǒm hǎai khráp",
+        "english": "My passport is missing."
+      },
+      "note": "In Thai, place the lost item before the verb: [item] + หาย (hǎai)."
+    },
+    {
+      "id": "20261222-2",
+      "thai": "ลืม",
+      "phonetic": "leuum",
+      "tones": [
+        "mid"
+      ],
+      "english": "to forget / to leave behind",
+      "category": "Verb",
+      "example": {
+        "thai": "ผมลืมโทรศัพท์ที่เคาน์เตอร์",
+        "phonetic": "phǒm leuum thoo-rá-sàp thîi khao-dtôoe",
+        "english": "I forgot my phone at the counter."
+      },
+      "note": "Use ลืม when you unintentionally left an item somewhere, rather than having it stolen or dropped."
+    },
+    {
+      "id": "20261222-3",
+      "thai": "กระเป๋าสตางค์",
+      "phonetic": "grà-bpǎow-sà-dtaang",
+      "tones": [
+        "low",
+        "rising",
+        "low",
+        "mid"
+      ],
+      "english": "wallet / purse",
+      "category": "Noun",
+      "example": {
+        "thai": "มีใครเจอกระเป๋าสตางค์ไหมครับ",
+        "phonetic": "mii khrai jooe grà-bpǎow-sà-dtaang mǎi khráp",
+        "english": "Has anyone found a wallet?"
+      },
+      "note": "Commonly shortened in casual spoken Thai to กระเป๋าตังค์ (grà-bpǎow-dtang)."
+    },
+    {
+      "id": "20261222-4",
+      "thai": "ขโมย",
+      "phonetic": "khà-mooi",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "english": "thief / to steal",
+      "category": "Noun",
+      "example": {
+        "thai": "เหมือนจะมีคนขโมยไปครับ",
+        "phonetic": "mǔean jà mii khon khà-mooi bpai khráp",
+        "english": "It seems like someone stole it."
+      },
+      "note": "Functions as both a noun ('thief') and a verb ('to steal'). To say 'got stolen', use โดนขโมย (doon khà-mooi)."
+    },
+    {
+      "id": "20261222-5",
+      "thai": "แจ้งความ",
+      "phonetic": "jâeng-khwaam",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "to file a police report",
+      "category": "Verb",
+      "example": {
+        "thai": "ต้องไปแจ้งความก่อนไหมครับ",
+        "phonetic": "dtâwng bpai jâeng-khwaam gàawn mǎi khráp",
+        "english": "Do I need to go file a police report first?"
+      },
+      "note": "A formal police report document is called a ใบแจ้งความ (bai jâeng-khwaam), essential for embassy passport replacements and travel insurance claims."
+    }
+  ]
+}
