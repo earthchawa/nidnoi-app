@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "theme": "Bicycle Maintenance & Rental",
+  "context": "At a Bike Shop",
+  "words": [
+    {
+      "id": "20261223-1",
+      "thai": "จักรยาน",
+      "phonetic": "jàk-krà-yaan",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "english": "bicycle",
+      "category": "Noun",
+      "example": {
+        "thai": "ร้านนี้มีจักรยานให้เลือกเยอะ",
+        "phonetic": "ráan níi mii jàk-krà-yaan hâi lʉ̂ak yə́",
+        "english": "This shop has a lot of bicycles to choose from."
+      },
+      "note": "In Thai, 'ขี่' (khìi) is used for riding two-wheeled vehicles like bicycles, whereas 'ขับ' (khàp) is used for driving cars."
+    },
+    {
+      "id": "20261223-2",
+      "thai": "ขี่",
+      "phonetic": "khìi",
+      "tones": [
+        "low"
+      ],
+      "english": "to ride",
+      "category": "Verb",
+      "example": {
+        "thai": "ขี่ในสวนสนุกมาก",
+        "phonetic": "khìi nai sǔan sà-nùk mâak",
+        "english": "Riding in the park is very fun."
+      },
+      "note": "'ขี่' literally means to straddle and ride, used for animals, bicycles, and motorbikes."
+    },
+    {
+      "id": "20261223-3",
+      "thai": "เบรก",
+      "phonetic": "brèek",
+      "tones": [
+        "low"
+      ],
+      "english": "brake",
+      "category": "Noun",
+      "example": {
+        "thai": "เบรกหลังไม่ค่อยดี",
+        "phonetic": "brèek lǎng mâi khɔ̂i dii",
+        "english": "The rear brake isn't working very well."
+      },
+      "note": "A loanword from English 'brake'. You can specify 'เบรกหน้า' (front brake) or 'เบรกหลัง' (rear brake)."
+    },
+    {
+      "id": "20261223-4",
+      "thai": "โซ่",
+      "phonetic": "sôo",
+      "tones": [
+        "falling"
+      ],
+      "english": "chain",
+      "category": "Noun",
+      "example": {
+        "thai": "โซ่หลุด ช่วยดูให้หน่อย",
+        "phonetic": "sôo lùt chûai duu hâi nɔ̀ɔi",
+        "english": "The chain came off, please take a look for me."
+      },
+      "note": "'หลุด' (lùt) means to slip off or come loose. 'โซ่หลุด' is a handy phrase if the bike chain pops off."
+    },
+    {
+      "id": "20261223-5",
+      "thai": "ปรับ",
+      "phonetic": "pràp",
+      "tones": [
+        "low"
+      ],
+      "english": "to adjust",
+      "category": "Verb",
+      "example": {
+        "thai": "ช่วยปรับเบาะให้สูงขึ้น",
+        "phonetic": "chûai pràp bɔ̀ hâi sǔung khʉ̂n",
+        "english": "Please adjust the seat higher for me."
+      },
+      "note": "'เบาะ' (bɔ̀) means seat or cushion. Use 'ปรับ' when asking mechanics to adjust seat height, handlebars, or gears."
+    }
+  ]
+}
