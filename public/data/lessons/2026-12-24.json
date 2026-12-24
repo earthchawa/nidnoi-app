@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-24",
+  "theme": "At a Bakery",
+  "context": "At a bakery",
+  "words": [
+    {
+      "id": "20261224-1",
+      "thai": "ขนมปัง",
+      "phonetic": "khà-nǒm-pang",
+      "tones": [
+        "low",
+        "rising",
+        "mid"
+      ],
+      "english": "bread / loaf",
+      "category": "noun",
+      "example": {
+        "thai": "มีขนมปังโฮลวีทไหมครับ",
+        "phonetic": "mii khà-nǒm-pang hoon-wíit mǎi khráp",
+        "english": "Do you have whole wheat bread?"
+      },
+      "note": "Most local bakeries display whole uncut loaves behind the counter that staff can prepare upon request."
+    },
+    {
+      "id": "20261224-2",
+      "thai": "หั่น",
+      "phonetic": "hàn",
+      "tones": [
+        "low"
+      ],
+      "english": "to slice / to cut",
+      "category": "verb",
+      "example": {
+        "thai": "ช่วยหั่นเป็นแผ่นหนาได้ไหมครับ",
+        "phonetic": "chûai hàn pen phɛ̀ɛn nǎa dâi mǎi khráp",
+        "english": "Could you please slice it into thick slices?"
+      },
+      "note": "You can specify 'แผ่นหนา' (phɛ̀ɛn nǎa, thick slice) or 'แผ่นบาง' (phɛ̀ɛn baang, thin slice)."
+    },
+    {
+      "id": "20261224-3",
+      "thai": "ไส้",
+      "phonetic": "sâi",
+      "tones": [
+        "falling"
+      ],
+      "english": "filling / stuffing",
+      "category": "noun",
+      "example": {
+        "thai": "ชิ้นนี้เป็นไส้อะไรครับ",
+        "phonetic": "chín níi pen sâi à-rai khráp",
+        "english": "What kind of filling is inside this one?"
+      },
+      "note": "Thai bakeries love filled buns. Common ones include 'ไส้สังขยา' (pandan custard) and 'ไส้เผือก' (taro)."
+    },
+    {
+      "id": "20261224-4",
+      "thai": "เนย",
+      "phonetic": "nəəi",
+      "tones": [
+        "mid"
+      ],
+      "english": "butter",
+      "category": "noun",
+      "example": {
+        "thai": "ครัวซองต์ใช้เนยแท้ไหมครับ",
+        "phonetic": "khruaa-sɔɔng chái nəəi thɛ́ɛ mǎi khráp",
+        "english": "Does the croissant use real butter?"
+      },
+      "note": "Saying 'เนยแท้' (nəəi thɛ́ɛ) asks for real dairy butter rather than margarine (เนยเทียม, nəəi thiam)."
+    },
+    {
+      "id": "20261224-5",
+      "thai": "เค้ก",
+      "phonetic": "khék",
+      "tones": [
+        "high"
+      ],
+      "english": "cake",
+      "category": "noun",
+      "example": {
+        "thai": "อยากได้เค้กช็อกโกแลตหนึ่งก้อนครับ",
+        "phonetic": "yàak dâi khék chɔ́k-koo-lɛ́ɛt nʉ̀ng gɔ̂ɔn khráp",
+        "english": "I would like one whole chocolate cake, please."
+      },
+      "note": "The classifier for a whole cake is 'ก้อน' (gɔ̂ɔn), whereas a sliced piece is 'ชิ้น' (chín)."
+    }
+  ]
+}
