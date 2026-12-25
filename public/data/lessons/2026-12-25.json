@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-25",
+  "theme": "Asking for Cutlery & Tableware",
+  "context": "At a restaurant",
+  "words": [
+    {
+      "id": "20261225-1",
+      "thai": "ช้อน",
+      "phonetic": "chɔ́ɔn",
+      "tones": [
+        "high"
+      ],
+      "english": "spoon",
+      "category": "Noun",
+      "example": {
+        "thai": "ขอช้อนสองคันครับ",
+        "phonetic": "khɔ̌ɔ chɔ́ɔn sɔ̌ɔng khan khráp",
+        "english": "Could I have two spoons, please?"
+      },
+      "note": "In Thailand, the spoon is the primary utensil held in the dominant hand; the classifier for spoons and forks is 'คัน' (khan)."
+    },
+    {
+      "id": "20261225-2",
+      "thai": "ส้อม",
+      "phonetic": "sɔ̂ɔm",
+      "tones": [
+        "falling"
+      ],
+      "english": "fork",
+      "category": "Noun",
+      "example": {
+        "thai": "ส้อมอันนี้ตกพื้น ขออันใหม่ด้วยครับ",
+        "phonetic": "sɔ̂ɔm an níi dtòk phʉ́ʉn, khɔ̌ɔ an mài dûuai khráp",
+        "english": "This fork fell on the floor, could I have a new one, please?"
+      },
+      "note": "Thai dining etiquette dictates that you do not put a fork directly into your mouth; use it only to push food onto your spoon."
+    },
+    {
+      "id": "20261225-3",
+      "thai": "ตะเกียบ",
+      "phonetic": "dtà-gìap",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "english": "chopsticks",
+      "category": "Noun",
+      "example": {
+        "thai": "ขอตะเกียบสองคู่ด้วยครับ",
+        "phonetic": "khɔ̌ɔ dtà-gìap sɔ̌ɔng khûu dûuai khráp",
+        "english": "Could we get two pairs of chopsticks as well, please?"
+      },
+      "note": "Chopsticks are standard for noodle soups and Chinese dishes, but are rarely provided automatically with rice plates unless requested."
+    },
+    {
+      "id": "20261225-4",
+      "thai": "จานแบ่ง",
+      "phonetic": "jaan-bàaeng",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "english": "sharing plate",
+      "category": "Noun",
+      "example": {
+        "thai": "รบกวนขอจานแบ่งสามใบครับ",
+        "phonetic": "róp-guan khɔ̌ɔ jaan-bàaeng sǎam bai khráp",
+        "english": "Could we trouble you for three sharing plates, please?"
+      },
+      "note": "Thai meals are family-style. Asking for 'จานแบ่ง' allows everyone at the table to share dishes placed in the center."
+    },
+    {
+      "id": "20261225-5",
+      "thai": "ทิชชู",
+      "phonetic": "thít-chuu",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "english": "tissue / napkin",
+      "category": "Noun",
+      "example": {
+        "thai": "ที่โต๊ะไม่มีทิชชูเลยครับ",
+        "phonetic": "thîi dtó mâi mii thít-chuu looei khráp",
+        "english": "There are no tissues at our table at all."
+      },
+      "note": "Thais use the loanword 'ทิชชู' for all forms of paper napkins, including the ubiquitous rolls found in dispensers at casual eateries."
+    }
+  ]
+}
