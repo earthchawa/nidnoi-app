@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-26",
+  "theme": "Taking the River Boat",
+  "context": "At the ferry pier",
+  "words": [
+    {
+      "id": "20261226-1",
+      "thai": "ท่าเรือ",
+      "phonetic": "thâa-reua",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "pier, ferry landing",
+      "category": "noun",
+      "example": {
+        "thai": "ท่าเรือนี้มีเรือไปไอคอนสยามไหม",
+        "phonetic": "thâa-reua née mee reua bpai ai-khaawn-sà-yǎam mǎi",
+        "english": "Does this pier have boats going to Iconsiam?"
+      },
+      "note": "Pier names on the Chao Phraya River almost always start with 'Tha', like Tha Tien (ท่าเตียน) or Tha Chang (ท่าช้าง)."
+    },
+    {
+      "id": "20261226-2",
+      "thai": "ตั๋ว",
+      "phonetic": "dtǔa",
+      "tones": [
+        "rising"
+      ],
+      "english": "ticket",
+      "category": "noun",
+      "example": {
+        "thai": "ซื้อตั๋วบนเรือได้เลย",
+        "phonetic": "súuue dtǔa bon reua dâai looei",
+        "english": "You can buy a ticket directly on the boat."
+      },
+      "note": "At some piers you buy tickets at a booth, while on regular boats a conductor with a metal tube dispenser collects fares on board."
+    },
+    {
+      "id": "20261226-3",
+      "thai": "ข้ามฟาก",
+      "phonetic": "khâam-fâak",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "english": "cross-river",
+      "category": "verb",
+      "example": {
+        "thai": "เรือข้ามฟากไปวัดอรุณขึ้นฝั่งไหน",
+        "phonetic": "reua khâam-fâak bpai wát à-run khêun fàng nǎi",
+        "english": "Which side do I board the cross-river ferry to Wat Arun?"
+      },
+      "note": "Rooa khaam faak refers specifically to the flat shuttle ferries that only go back and forth across the river, usually costing around 5 baht."
+    },
+    {
+      "id": "20261226-4",
+      "thai": "ธง",
+      "phonetic": "thong",
+      "tones": [
+        "mid"
+      ],
+      "english": "flag",
+      "category": "noun",
+      "example": {
+        "thai": "เรือธงสีส้มราคาคนละสิบหกบาท",
+        "phonetic": "reua thong sěe-sôm raa-khaa khon-lá sìp-hòk bàat",
+        "english": "The orange flag boat costs sixteen baht per person."
+      },
+      "note": "Chao Phraya Express boats use colored flags to indicate routes: Orange flag stops at most piers daily; Yellow and Green are weekday rush-hour express."
+    },
+    {
+      "id": "20261226-5",
+      "thai": "เทียบ",
+      "phonetic": "thîap",
+      "tones": [
+        "falling"
+      ],
+      "english": "to dock, pull alongside",
+      "category": "verb",
+      "example": {
+        "thai": "รอเรือเทียบเรียบร้อยก่อนก้าวขึ้น",
+        "phonetic": "raaw reua thîap rîap-ráawy gàawn gâao khêun",
+        "english": "Wait until the boat docks properly before stepping on."
+      },
+      "note": "Pier staff will blow a whistle and hold the rope tightly when the boat docks; always wait until the boat is firmly tied before stepping."
+    }
+  ]
+}
