@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "theme": "Handling a Condo Noise Complaint",
+  "context": "Reporting a noise complaint",
+  "words": [
+    {
+      "id": "20261227-1",
+      "thai": "เสียงดัง",
+      "phonetic": "sǐang-dang",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "english": "loud / noisy",
+      "category": "Adjective",
+      "example": {
+        "thai": "ชั้นบนทำเสียงดังมากเลยครับ",
+        "phonetic": "chán-bon tham sǐang-dang mâak looei khráp",
+        "english": "The floor above is making a lot of loud noise."
+      },
+      "note": "Can describe blaring music, dragging furniture, or loud stomping. Commonly paired with ทำ (tham) to mean 'making noise'."
+    },
+    {
+      "id": "20261227-2",
+      "thai": "รบกวน",
+      "phonetic": "róp-kuan",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "english": "to disturb / to bother",
+      "category": "Verb",
+      "example": {
+        "thai": "เสียงเพลงรบกวนเวลานอนครับ",
+        "phonetic": "sǐang pleeng róp-kuan wee-laa nɔɔn khráp",
+        "english": "The music is disturbing my sleep."
+      },
+      "note": "Also used as a polite preface like 'Sorry to trouble you' (รบกวนช่วย...) when asking condo staff or guards for assistance."
+    },
+    {
+      "id": "20261227-3",
+      "thai": "ดึก",
+      "phonetic": "dʉ̀k",
+      "tones": [
+        "low"
+      ],
+      "english": "late at night",
+      "category": "Time",
+      "example": {
+        "thai": "ดึกแล้ว เขายังไม่ยอมหยุดเล่นดนตรี",
+        "phonetic": "dʉ̀k lέɛo, kháo yang mâi yɔɔm yùt lên don-trii",
+        "english": "It's late at night, but they still won't stop playing music."
+      },
+      "note": "Refers to hours generally after 10 PM. 'ตอนดึก' (dtɔɔn dʉ̀k) is the typical threshold when residential quiet hours begin."
+    },
+    {
+      "id": "20261227-4",
+      "thai": "เกรงใจ",
+      "phonetic": "kreeng-jai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "considerate / mindful of others",
+      "category": "Concept",
+      "example": {
+        "thai": "คนเราต้องรู้จักเกรงใจเพื่อนบ้าน",
+        "phonetic": "khon-rao dtɔ̂ng rúu-jàk kreeng-jai phʉ̂an-bâan",
+        "english": "People should know how to be considerate of their neighbors."
+      },
+      "note": "A foundational Thai social value. Accusing a neighbor of being 'ไม่เกรงใจ' (inconsiderate) carries serious moral weight."
+    },
+    {
+      "id": "20261227-5",
+      "thai": "เตือน",
+      "phonetic": "tʉan",
+      "tones": [
+        "mid"
+      ],
+      "english": "to warn / to give a polite reminder",
+      "category": "Verb",
+      "example": {
+        "thai": "เจ้าหน้าที่ช่วยไปเตือนให้ได้ไหมครับ",
+        "phonetic": "jâo-nâa-thîi chûai bpai tʉan hâi dâi mǎi khráp",
+        "english": "Could the building staff please go give them a warning?"
+      },
+      "note": "In Thailand, it is culturally discouraged to confront noisy neighbors face-to-face; always ask condo guards or staff to 'เตือน' them."
+    }
+  ]
+}
