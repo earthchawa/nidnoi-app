@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-28",
+  "theme": "At the Swimming Pool",
+  "context": "At the swimming pool",
+  "words": [
+    {
+      "id": "20261228-1",
+      "thai": "สระว่ายน้ำ",
+      "phonetic": "sà wâai nám",
+      "tones": [
+        "low",
+        "falling",
+        "high"
+      ],
+      "english": "swimming pool",
+      "category": "Facility",
+      "example": {
+        "thai": "สระว่ายน้ำเปิดกี่โมงครับ",
+        "phonetic": "sà wâai nám pòet gìi moong khráp",
+        "english": "What time does the swimming pool open?"
+      },
+      "note": "In everyday conversation, expats and Thais often shorten this to just 'สระ' (sà)."
+    },
+    {
+      "id": "20261228-2",
+      "thai": "ชุดว่ายน้ำ",
+      "phonetic": "chút wâai nám",
+      "tones": [
+        "high",
+        "falling",
+        "high"
+      ],
+      "english": "swimsuit / swimwear",
+      "category": "Clothing",
+      "example": {
+        "thai": "ต้องใส่ชุดว่ายน้ำเท่านั้น",
+        "phonetic": "dtɔ̂ong sài chút wâai nám thâo-nán",
+        "english": "You must wear proper swimwear only."
+      },
+      "note": "Most condo and public pools in Thailand strictly enforce wearing proper swimwear before entering."
+    },
+    {
+      "id": "20261228-3",
+      "thai": "ลึก",
+      "phonetic": "lúk",
+      "tones": [
+        "high"
+      ],
+      "english": "deep",
+      "category": "Adjective",
+      "example": {
+        "thai": "ฝั่งนี้ลึกกี่เมตร",
+        "phonetic": "făng níi lúk gìi méet",
+        "english": "How many meters deep is this side?"
+      },
+      "note": "Condo and resort pools usually display depth measurements in meters (เมตร) along the pool edge."
+    },
+    {
+      "id": "20261228-4",
+      "thai": "ตื้น",
+      "phonetic": "tûen",
+      "tones": [
+        "falling"
+      ],
+      "english": "shallow",
+      "category": "Adjective",
+      "example": {
+        "thai": "ตรงนั้นตื้น เหมาะกับเด็ก",
+        "phonetic": "dtrong nán tûen mɔ̀ gap dèk",
+        "english": "Over there is shallow, suitable for children."
+      },
+      "note": "'ตื้น' (tûen) is the direct opposite of 'ลึก' (lúk) and is useful when identifying kid-friendly zones."
+    },
+    {
+      "id": "20261228-5",
+      "thai": "ผ้าเช็ดตัว",
+      "phonetic": "phâa chét tuua",
+      "tones": [
+        "falling",
+        "high",
+        "mid"
+      ],
+      "english": "towel",
+      "category": "Essentials",
+      "example": {
+        "thai": "ขอผ้าเช็ดตัวเพิ่มได้ไหม",
+        "phonetic": "khɔ̌o phâa chét tuua phôem dâai mái",
+        "english": "Can I get an extra towel?"
+      },
+      "note": "Literally 'cloth to wipe body', this phrase works at pools, gyms, hotels, and spas alike."
+    }
+  ]
+}
