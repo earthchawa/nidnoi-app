@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "theme": "Condo Pest Control",
+  "context": "Arranging pest control",
+  "words": [
+    {
+      "id": "20261229-1",
+      "thai": "ปลวก",
+      "phonetic": "plùak",
+      "tones": [
+        "low"
+      ],
+      "english": "termite, termites",
+      "category": "Noun",
+      "example": {
+        "thai": "มีปลวกกินตู้เสื้อผ้าไม้ครับ",
+        "phonetic": "mee plùak gin dtôo-sêuua-phâa máai khráp",
+        "english": "There are termites eating the wooden wardrobe."
+      },
+      "note": "In Thailand's humid climate, subterranean termites often attack baseboards and built-in wooden cabinetry; look out for mud trails along walls."
+    },
+    {
+      "id": "20261229-2",
+      "thai": "แมลงสาบ",
+      "phonetic": "má-laaeng-sàap",
+      "tones": [
+        "high",
+        "mid",
+        "low"
+      ],
+      "english": "cockroach",
+      "category": "Noun",
+      "example": {
+        "thai": "เมื่อคืนเจอแมลงสาบตัวใหญ่ในครัว",
+        "phonetic": "mêuua-kheun jooe má-laaeng-sàap dtua-yài nai khruaa",
+        "english": "Last night I found a big cockroach in the kitchen."
+      },
+      "note": "Cockroaches in high-rise condos typically enter through unsealed floor drains; installing mesh drain traps helps stop them."
+    },
+    {
+      "id": "20261229-3",
+      "thai": "มด",
+      "phonetic": "mót",
+      "tones": [
+        "high"
+      ],
+      "english": "ant, ants",
+      "category": "Noun",
+      "example": {
+        "thai": "มดเดินตามกำแพงเยอะมาก",
+        "phonetic": "mót dooen dtaam gam-phaaeng yóe mâak",
+        "english": "There are so many ants walking along the wall."
+      },
+      "note": "Tiny sugar ants will detect unsealed fruit or sweet drink drops in minutes; keeping food in airtight containers is essential."
+    },
+    {
+      "id": "20261229-4",
+      "thai": "พ่น",
+      "phonetic": "phôn",
+      "tones": [
+        "falling"
+      ],
+      "english": "to spray, to fog",
+      "category": "Verb",
+      "example": {
+        "thai": "เขาจะมาพ่นควันไล่ยุงตอนบ่าย",
+        "phonetic": "kháo jà maa phôn khwan lâi yoong dtaawn-bàai",
+        "english": "They will come fog for mosquitoes in the afternoon."
+      },
+      "note": "Condos regularly announce thermal fogging (พ่นควัน) for dengue prevention; ensure your balcony sliding doors and exhaust vents are shut."
+    },
+    {
+      "id": "20261229-5",
+      "thai": "ปลอดภัย",
+      "phonetic": "bplàawt-phai",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "english": "safe",
+      "category": "Adjective",
+      "example": {
+        "thai": "สารเคมีนี้ปลอดภัยต่อสัตว์เลี้ยงไหม",
+        "phonetic": "săan-kheh-mee née bplàawt-phai dtàaw sàt-líang măi",
+        "english": "Is this chemical safe for pets?"
+      },
+      "note": "Always confirm pet safety before technicians spray inside your unit, and ask how many hours to keep the room ventilated before returning."
+    }
+  ]
+}
