@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-30",
+  "theme": "Visiting a Thai Temple",
+  "context": "At the temple",
+  "words": [
+    {
+      "id": "20261230-1",
+      "thai": "ไหว้พระ",
+      "phonetic": "wâi-phrá",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "english": "to pay respects to Buddha",
+      "category": "Verb",
+      "example": {
+        "thai": "วันนี้คนเยอะ เข้าไปไหว้พระข้างในกันครับ",
+        "phonetic": "wan-níi khon yóe, khâo bpai wâi-phrá khâang-nai gan khráp",
+        "english": "There are quite a few people today; let's head inside to pay our respects."
+      },
+      "note": "When wai-ing a Buddha statue or monk, Thais raise their hands higher than a normal greeting, touching their thumbs between the eyebrows with fingertips at the hairline."
+    },
+    {
+      "id": "20261230-2",
+      "thai": "ทำบุญ",
+      "phonetic": "tham-bun",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "to make merit",
+      "category": "Verb",
+      "example": {
+        "thai": "วันเกิดอยากไปทำบุญปล่อยปลาที่วัด",
+        "phonetic": "wan-gòoet yàak bpai tham-bun bplàawy-bplaa thîi wát",
+        "english": "On my birthday, I'd like to go make merit and release fish at the temple."
+      },
+      "note": "Making merit is central to everyday Thai culture; people often visit temples on birthdays, New Year, or to reset after a streak of bad luck."
+    },
+    {
+      "id": "20261230-3",
+      "thai": "ธูป",
+      "phonetic": "thûup",
+      "tones": [
+        "falling"
+      ],
+      "english": "incense stick",
+      "category": "Noun",
+      "example": {
+        "thai": "จุดธูปแล้วอธิษฐานขอพรก่อนครับ",
+        "phonetic": "jùt thûup láaeo à-thít-thǎan khǎaw-phaawn gàawn khráp",
+        "english": "Light the incense and make a silent wish for a blessing first."
+      },
+      "note": "Incense is lit in sets of three to honor the 'Triple Gem': the Buddha, his teachings (Dhamma), and the monastic community (Sangha). Wave your hand to extinguish flames rather than blowing on them."
+    },
+    {
+      "id": "20261230-4",
+      "thai": "เทียน",
+      "phonetic": "thian",
+      "tones": [
+        "mid"
+      ],
+      "english": "candle",
+      "category": "Noun",
+      "example": {
+        "thai": "ช่วยจุดเทียนสีเหลืองให้เล่มหนึ่งได้ไหม",
+        "phonetic": "chûuay jùt thian sǐi-lǔeang hâi lêm nèung dâai mái",
+        "english": "Could you please light one yellow candle for me?"
+      },
+      "note": "Standard temple worship kits include a yellow candle, three incense sticks, and a small gold leaf square wrapped in paper."
+    },
+    {
+      "id": "20261230-5",
+      "thai": "ปิดทอง",
+      "phonetic": "bpìt-thaawng",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "english": "to apply gold leaf",
+      "category": "Verb",
+      "example": {
+        "thai": "ซื้อแผ่นทองมาปิดทององค์พระกันครับ",
+        "phonetic": "súue phàaen-thaawng maa bpìt-thaawng ong-phrá gan khráp",
+        "english": "Let's buy gold leaf sheets and go place them on the Buddha statue."
+      },
+      "note": "Applying gold leaf to specific parts of a statue carries symbolic intentions: the forehead for wisdom, the chest for a pure heart, or the hands for success."
+    }
+  ]
+}
