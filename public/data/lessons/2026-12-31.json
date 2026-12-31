@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-31",
+  "theme": "New Year's Eve Countdown",
+  "context": "At a countdown event",
+  "words": [
+    {
+      "id": "20261231-1",
+      "thai": "พลุ",
+      "phonetic": "phlú",
+      "tones": [
+        "high"
+      ],
+      "english": "fireworks",
+      "category": "Noun",
+      "example": {
+        "thai": "คืนนี้จะเริ่มจุดพลุกี่โมงครับ",
+        "phonetic": "khuuen níi jà rooim jùt phlú kìi moong khráp",
+        "english": "What time will they start setting off fireworks tonight?"
+      },
+      "note": "Use 'จุดพลุ' (jùt phlú) for lighting or launching fireworks. Major spots along Bangkok's Chao Phraya River feature world-class displays."
+    },
+    {
+      "id": "20261231-2",
+      "thai": "นับถอยหลัง",
+      "phonetic": "náp-thɔ̌i-lǎng",
+      "tones": [
+        "high",
+        "rising",
+        "rising"
+      ],
+      "english": "to count down; countdown",
+      "category": "Verb",
+      "example": {
+        "thai": "ทุกคนเตรียมตัวนับถอยหลังพร้อมกัน",
+        "phonetic": "thúk khon triiam-dtua náp-thɔ̌i-lǎng phrɔ́ɔm kan",
+        "english": "Everyone get ready to count down together!"
+      },
+      "note": "Literally 'count backwards'. Thai speakers also use the loanword 'เคานต์ดาวน์' (khao-daao) interchangeably."
+    },
+    {
+      "id": "20261231-3",
+      "thai": "เที่ยงคืน",
+      "phonetic": "thîang-khuuen",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "english": "midnight",
+      "category": "Noun",
+      "example": {
+        "thai": "เราจะฉลองตอนเที่ยงคืนเป๊ะ",
+        "phonetic": "rao jà chà-lɔ̌ɔng dtɔɔn thîang-khuuen pé",
+        "english": "We will celebrate right at midnight."
+      },
+      "note": "'เป๊ะ' (pé) means exactly or on the dot. 'เที่ยงคืนเป๊ะ' means exactly at 12:00 midnight."
+    },
+    {
+      "id": "20261231-4",
+      "thai": "เบียด",
+      "phonetic": "bìiat",
+      "tones": [
+        "low"
+      ],
+      "english": "crowded; to jostle or squeeze in",
+      "category": "Verb",
+      "example": {
+        "thai": "คนเยอะ อย่าเบียดกันครับ",
+        "phonetic": "khon yóe, yàa bìiat kan khráp",
+        "english": "There are lots of people, please don't push each other."
+      },
+      "note": "Crucial word in mass gatherings like CentralWorld or BTS stations when crowds press close together."
+    },
+    {
+      "id": "20261231-5",
+      "thai": "จุดชมวิว",
+      "phonetic": "jùt-chom-wiu",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "english": "viewpoint; scenic spot",
+      "category": "Noun",
+      "example": {
+        "thai": "สะพานนี้เป็นจุดชมวิวที่สวยที่สุด",
+        "phonetic": "sà-phaan níi pen jùt-chom-wiu thîi sǔuai thîi-sùt",
+        "english": "This bridge is the most beautiful viewpoint."
+      },
+      "note": "Made from 'จุด' (point/spot), 'ชม' (admire/view), and 'วิว' (view). Common on maps and event signage across Thailand."
+    }
+  ]
+}
