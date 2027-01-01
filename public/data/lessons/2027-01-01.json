@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-01",
+  "theme": "At a Locksmith Shop",
+  "context": "At a Locksmith",
+  "words": [
+    {
+      "id": "20270101-1",
+      "thai": "กุญแจ",
+      "phonetic": "gun-jae",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "english": "key, lock",
+      "category": "Noun",
+      "example": {
+        "thai": "ขอกุญแจสองอันครับ",
+        "phonetic": "kɔ̌ɔ gun-jae sɔ̌ɔng an kráp",
+        "english": "May I have two keys, please?"
+      },
+      "note": "Can refer to both the physical key and the lock mechanism generally depending on the context."
+    },
+    {
+      "id": "20270101-2",
+      "thai": "ปั๊ม",
+      "phonetic": "bpam",
+      "tones": [
+        "high"
+      ],
+      "english": "to duplicate, to cut (a key)",
+      "category": "Verb",
+      "example": {
+        "thai": "ปั๊มอันนี้ใช้เวลากี่นาทีครับ",
+        "phonetic": "bpam an née chái wee-laa gèe naa-thii kráp",
+        "english": "How many minutes does it take to duplicate this one?"
+      },
+      "note": "Borrowed from 'pump', this verb is standard colloquial Thai for stamping, cutting, or duplicating keys."
+    },
+    {
+      "id": "20270101-3",
+      "thai": "สำรอง",
+      "phonetic": "sǎm-rɔɔng",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "english": "spare, backup",
+      "category": "Noun / Modifier",
+      "example": {
+        "thai": "อยากได้สำรองอีกอันครับ",
+        "phonetic": "yàak dâai sǎm-rɔɔng èek an kráp",
+        "english": "I would like another spare, please."
+      },
+      "note": "Commonly placed directly after a noun, as in 'กุญแจสำรอง' to specify a backup or spare key."
+    },
+    {
+      "id": "20270101-4",
+      "thai": "ลูกบิด",
+      "phonetic": "lûuk-bìt",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "english": "doorknob, round lock",
+      "category": "Noun",
+      "example": {
+        "thai": "ลูกบิดอันนี้หมุนไม่ไป",
+        "phonetic": "lûuk-bìt an née mǔn mâi bpai",
+        "english": "This doorknob won't turn."
+      },
+      "note": "Standard cylindrical doorknobs found across most Thai apartments and condo interior doors are called this."
+    },
+    {
+      "id": "20270101-5",
+      "thai": "แม่กุญแจ",
+      "phonetic": "mâae-gun-jae",
+      "tones": [
+        "falling",
+        "mid",
+        "mid"
+      ],
+      "english": "padlock",
+      "category": "Noun",
+      "example": {
+        "thai": "ซื้อแม่กุญแจแบบนี้ได้ที่ไหน",
+        "phonetic": "sʉ́ʉ mâae-gun-jae bɛ̀ɛp née dâai thîi-nǎi",
+        "english": "Where can I buy this type of padlock?"
+      },
+      "note": "Thai metaphorically calls the lock body 'mother key' (แม่กุญแจ) and the small keys 'child keys' (ลูกกุญแจ)."
+    }
+  ]
+}
