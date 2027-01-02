@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-02",
+  "theme": "Moving House & Condo Relocation",
+  "context": "Hiring movers",
+  "words": [
+    {
+      "id": "20270102-1",
+      "thai": "ย้าย",
+      "phonetic": "yáai",
+      "tones": [
+        "high"
+      ],
+      "english": "to move / relocate",
+      "category": "Verb",
+      "example": {
+        "thai": "สิ้นเดือนนี้ผมจะย้ายห้องครับ",
+        "phonetic": "sîn duean née phǒm jà yáai hôong khráp",
+        "english": "At the end of this month, I am going to move rooms."
+      },
+      "note": "Commonly paired with destinations like ย้ายบ้าน (move house), ย้ายห้อง (move condo/room), or ย้ายคอนโด (move condo)."
+    },
+    {
+      "id": "20270102-2",
+      "thai": "ขน",
+      "phonetic": "khǒn",
+      "tones": [
+        "rising"
+      ],
+      "english": "to transport / haul (goods)",
+      "category": "Verb",
+      "example": {
+        "thai": "มีตู้เย็นกับที่นอนให้ช่วยขนครับ",
+        "phonetic": "mee dtôo-yen gàp thêe-nawn hâi chûay khǒn khráp",
+        "english": "I have a refrigerator and a mattress for you to help transport."
+      },
+      "note": "A moving truck with a driver and helper is often called รถรับจ้างขนของ (rot ráp-jâang khǒn khǎwng)."
+    },
+    {
+      "id": "20270102-3",
+      "thai": "ยก",
+      "phonetic": "yók",
+      "tones": [
+        "high"
+      ],
+      "english": "to lift / carry",
+      "category": "Verb",
+      "example": {
+        "thai": "ตู้ตัวนี้ยกสองคนไหวไหมครับ",
+        "phonetic": "dtôo dtua née yók sǎwng khon wǎi mǎi khráp",
+        "english": "Can two people manage to lift this wardrobe?"
+      },
+      "note": "Use คนยก (khon yók) to ask for dedicated porters or helpers when booking a moving truck online or via apps like Deliveree."
+    },
+    {
+      "id": "20270102-4",
+      "thai": "ชั้น",
+      "phonetic": "chán",
+      "tones": [
+        "high"
+      ],
+      "english": "floor / storey",
+      "category": "Noun",
+      "example": {
+        "thai": "ห้องใหม่อยู่ชั้นแปดครับ",
+        "phonetic": "hôong mài yòo chán bpàaet khráp",
+        "english": "The new room is on the eighth floor."
+      },
+      "note": "Moving services often charge extra fees per floor if there is no elevator, so always specify the floor level upfront."
+    },
+    {
+      "id": "20270102-5",
+      "thai": "ลิฟต์",
+      "phonetic": "líp",
+      "tones": [
+        "high"
+      ],
+      "english": "elevator / lift",
+      "category": "Noun",
+      "example": {
+        "thai": "ที่คอนโดมีลิฟต์ตัวใหญ่ไหมครับ",
+        "phonetic": "thêe khaawn-doh mee líp dtua yài mǎi khráp",
+        "english": "Does the condo have a large elevator?"
+      },
+      "note": "A freight or service elevator reserved for move-ins is specifically referred to as ลิฟต์ขนของ (líp khǒn khǎwng)."
+    }
+  ]
+}
